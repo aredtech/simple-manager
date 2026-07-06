@@ -61,7 +61,7 @@ macOS's built-in Force Quit Applications panel (`⌥⌘⎋`) only quits **one ap
 ### Quick start
 
 ```bash
-git clone https://github.com/yourusername/simple-manager.git
+git clone https://github.com/aredtech/simple-manager.git
 cd simple-manager
 ./Scripts/build_app.sh && open .build/app/SimpleManager.app
 ```
@@ -83,6 +83,19 @@ swift test
 ```
 
 Tests cover the quit pipeline (graceful-then-force logic) and the self-exclusion helper.
+
+### Build a release DMG
+
+```bash
+./Scripts/release.sh 1.0.0
+```
+
+Outputs a distributable DMG (with an `/Applications` symlink for drag-to-install) and a SHA-256 checksum to `.build/dist/`:
+
+```
+SimpleManager-v1.0.0.dmg
+SimpleManager-v1.0.0.dmg.sha256
+```
 
 ---
 
